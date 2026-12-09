@@ -9,7 +9,7 @@
     <VendorTag>feature.video.eis.support</VendorTag>
     <Type>Byte</Type>
     <Count>1</Count>
-    <Value>1</Value>
+    <Value>0</Value>
   </Feature>
   <Feature>
     <VendorTag>tunning.video.eis.preview.scale</VendorTag>
@@ -33,7 +33,7 @@
     <VendorTag>high.mfnr.picturesize</VendorTag>
     <Type>Int32</Type>
     <Count>2</Count>
-    <Value>4032*3008</Value>
+    <Value>4608*3456</Value>
   </Feature>
   <Feature>
     <VendorTag>feature.high.definition.support</VendorTag>
@@ -231,7 +231,7 @@
     <VendorTag>supernight.picturesize</VendorTag>
     <Type>Int32</Type>
     <Count>6</Count>
-    <Value>4032*3024*4032*3024*4032*3024</Value>
+    <Value>4656*3496*4656*3496*4656*3496</Value>
   </Feature>
   <Feature>
     <VendorTag>feature.front.suppernight.support</VendorTag>

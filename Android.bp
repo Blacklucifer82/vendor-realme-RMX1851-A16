@@ -7146,6 +7146,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libcamera_metadata_shim",
                 "libc++",
+                "libc",
                 "libcutils",
                 "liblog",
                 "qcom.camera.log",
@@ -7166,7 +7167,6 @@ cc_prebuilt_library_shared {
                 "libsync",
                 "libz",
                 "libdl",
-                "libc",
                 "libm",
             ],
         },
@@ -8247,7 +8247,6 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
-                "libutils",
                 "libcutils",
                 "libion",
                 "libc++",
