@@ -1,0 +1,6 @@
+service oppoalgoprocessservice /vendor/bin/hw/vendor.oppo.hardware.camera.oppoAlgoProcessService@1.0-service
+    class main
+    user media
+    ioprio rt 4
+    group camera input drmrpc sdcard_rw system
+    seclabel u:r:hal_camera_default:s0
