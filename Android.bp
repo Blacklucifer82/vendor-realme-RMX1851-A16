@@ -4,6 +4,7 @@
 
 soong_namespace {
     imports: [
+        "hardware/qcom-caf/sdm845",
     ],
 }
 
@@ -2667,6 +2668,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libvppclient.so",
             ],
             shared_libs: [
+                "libqdMetaData",
                 "libhidlbase",
                 "libhidltransport",
                 "liblog",
@@ -2676,7 +2678,6 @@ cc_prebuilt_library_shared {
                 "vendor.qti.hardware.vpp@1.1",
                 "libvpplibrary",
                 "libcutils",
-                "libqdMetaData",
                 "libc++",
                 "libc",
                 "libm",
@@ -2688,6 +2689,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libvppclient.so",
             ],
             shared_libs: [
+                "libqdMetaData",
                 "libhidlbase",
                 "libhidltransport",
                 "liblog",
@@ -2697,7 +2699,6 @@ cc_prebuilt_library_shared {
                 "vendor.qti.hardware.vpp@1.1",
                 "libvpplibrary",
                 "libcutils",
-                "libqdMetaData",
                 "libc++",
                 "libc",
                 "libm",
@@ -2763,12 +2764,12 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libvpplibrary.so",
             ],
             shared_libs: [
+                "libqdMetaData",
                 "libhidlbase",
                 "libutils",
                 "vendor.qti.hardware.capabilityconfigstore@1.0",
                 "libcutils",
                 "liblog",
-                "libqdMetaData",
                 "libvpphvx",
                 "libadsprpc",
                 "libc++",
@@ -2782,12 +2783,12 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libvpplibrary.so",
             ],
             shared_libs: [
+                "libqdMetaData",
                 "libhidlbase",
                 "libutils",
                 "vendor.qti.hardware.capabilityconfigstore@1.0",
                 "libcutils",
                 "liblog",
-                "libqdMetaData",
                 "libvpphvx",
                 "libadsprpc",
                 "libc++",
@@ -4039,37 +4040,6 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-cc_prebuilt_library_shared {
-    name: "libssrec",
-    owner: "realme",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libssrec.so",
-            ],
-            shared_libs: [
-                "libaudioutils",
-                "libcutils",
-                "liblog",
-                "libtinyalsa",
-                "libtinycompress",
-                "libaudioroute",
-                "libexpat",
-                "libprocessgroup",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
 
 cc_prebuilt_library_shared {
     name: "libsurround_3mic_proc",
@@ -4505,6 +4475,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libwfdsourcesession_proprietary.so",
             ],
             shared_libs: [
+                "libqdMetaData",
                 "liblog",
                 "libutils",
                 "libcutils",
@@ -4515,7 +4486,6 @@ cc_prebuilt_library_shared {
                 "libwfdmminterface_proprietary",
                 "libmedia_helper",
                 "libwfdmmsrc_proprietary",
-                "libqdMetaData",
                 "libhidlbase",
                 "libwfdsourcesm_proprietary",
                 "libc++",
@@ -4542,6 +4512,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libwfdsourcesm_proprietary.so",
             ],
             shared_libs: [
+                "libqdMetaData",
                 "libc++",
                 "libcutils",
                 "libutils",
@@ -4553,7 +4524,6 @@ cc_prebuilt_library_shared {
                 "libmmosal_vendor",
                 "libwfdcommonutils_proprietary",
                 "libwfdconfigutils_proprietary",
-                "libqdMetaData",
                 "libwfdmminterface_proprietary",
                 "libwfdmodulehdcpsession",
                 "libhidlbase",
@@ -5968,6 +5938,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/camera/components/com.qti.node.eisv2.so",
             ],
             shared_libs: [
+                "libqdMetaData",
                 "libc++",
                 "libcutils",
                 "liblog",
@@ -5975,7 +5946,6 @@ cc_prebuilt_library_shared {
                 "vendor.oplus.hardware.orms@1.0",
                 "libormshalclient",
                 "libxml2",
-                "libqdMetaData",
                 "libcdsprpc",
                 "libsnsapi",
                 "libqmi_common_so",
@@ -6010,6 +5980,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/camera/components/com.qti.node.eisv3.so",
             ],
             shared_libs: [
+                "libqdMetaData",
                 "libc++",
                 "libcutils",
                 "liblog",
@@ -6017,7 +5988,6 @@ cc_prebuilt_library_shared {
                 "vendor.oplus.hardware.orms@1.0",
                 "libormshalclient",
                 "libxml2",
-                "libqdMetaData",
                 "libcdsprpc",
                 "libsnsapi",
                 "libqmi_common_so",
@@ -7182,6 +7152,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "camera.qcom",
     owner: "realme",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -7191,6 +7162,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/hw/camera.qcom.so",
             ],
             shared_libs: [
+                "libqdMetaData",
                 "libcamera_metadata_shim",
                 "libc++",
                 "libc",
@@ -7200,7 +7172,6 @@ cc_prebuilt_library_shared {
                 "vendor.oplus.hardware.orms@1.0",
                 "libormshalclient",
                 "libxml2",
-                "libqdMetaData",
                 "libcdsprpc",
                 "libsnsapi",
                 "libqmi_common_so",
@@ -9068,6 +9039,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libarcsoft_relighting_pro_image",
     owner: "realme",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -9079,7 +9051,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libmpbase",
                 "liblog",
-                "libstdc++_vendor",
                 "libm",
                 "libc",
                 "libdl",
@@ -9313,6 +9284,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libcamera_nn_stub",
     owner: "realme",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -9322,11 +9294,11 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcamera_nn_stub.so",
             ],
             shared_libs: [
+                "libqdMetaData",
                 "libc++",
                 "libcutils",
                 "liblog",
                 "libcdsprpc",
-                "libqdMetaData",
                 "libsnsapi",
                 "libqmi_common_so",
                 "libqmi_cci",
@@ -9356,13 +9328,13 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcamhidlsensor.so",
             ],
             shared_libs: [
+                "libqdMetaData",
                 "libhidlbase",
                 "libhidltransport",
                 "android.frameworks.sensorservice@1.0",
                 "liblog",
                 "libgui_vendor",
                 "libhardware",
-                "libqdMetaData",
                 "libutils",
                 "libui",
                 "libcutils",
@@ -11902,6 +11874,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libril-qc-hal-qmi.so",
             ],
             shared_libs: [
+                "libqdutils",
                 "vendor.oplus.hardware.radio@1.0",
                 "vendor.oplus.hardware.appradio@1.0",
                 "vendor.oplus.hardware.ims@1.0",
@@ -11963,7 +11936,6 @@ cc_prebuilt_library_shared {
                 "android.hardware.radio@1.4",
                 "android.hardware.radio@1.5",
                 "android.hardware.radio.deprecated@1.0",
-                "libqdutils",
                 "qtimutex",
                 "libprotobuf-cpp-full-3.9.1-vendorcompat",
                 "libvndksupport",
@@ -12154,6 +12126,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsdedrm",
     owner: "realme",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -12163,9 +12136,9 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libsdedrm.so",
             ],
             shared_libs: [
-                "libdrm",
                 "libdrmutils",
                 "libdisplaydebug",
+                "libdrm",
                 "libc++",
                 "libc",
                 "libm",
@@ -12181,6 +12154,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsdm-color",
     owner: "realme",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -12190,11 +12164,11 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libsdm-color.so",
             ],
             shared_libs: [
+                "libdisplaydebug",
                 "liblog",
                 "libcutils",
                 "libbinder",
                 "libutils",
-                "libdisplaydebug",
                 "libtinyxml2_1",
                 "libc++",
                 "libc",
@@ -12211,6 +12185,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsdm-diag",
     owner: "realme",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -12220,10 +12195,10 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libsdm-diag.so",
             ],
             shared_libs: [
-                "libdiag",
                 "libsdmutils",
-                "libbinder",
                 "libdisplaydebug",
+                "libdiag",
+                "libbinder",
                 "libc++",
                 "libc",
                 "libm",
@@ -12239,6 +12214,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsdm-disp-vndapis",
     owner: "realme",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -12248,8 +12224,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libsdm-disp-vndapis.so",
             ],
             shared_libs: [
-                "libdisplaydebug",
                 "libqservice",
+                "libdisplaydebug",
                 "libbinder",
                 "libcutils",
                 "libutils",
@@ -12278,8 +12254,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libsdmextension.so",
             ],
             shared_libs: [
-                "libdisplaydebug",
                 "libsdmutils",
+                "libdisplaydebug",
                 "libdisplayqos",
                 "libsdm-color",
                 "libc++",
@@ -19642,15 +19618,16 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "mm-pp-dpps",
     owner: "realme",
+    check_elf_files: false,
     target: {
         android_arm64: {
             srcs: [
                 "proprietary/vendor/bin/mm-pp-dpps",
             ],
             shared_libs: [
+                "libqdutils",
                 "libcutils",
                 "libdisp-aba",
-                "libqdutils",
                 "libutils",
                 "liblog",
                 "libbinder",
@@ -19659,7 +19636,6 @@ cc_prebuilt_binary {
                 "libhidlbase",
                 "libhidltransport",
                 "android.frameworks.sensorservice@1.0",
-                "libtinyxml",
                 "libc++",
                 "libc",
                 "libm",
@@ -20321,6 +20297,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/vppservice",
             ],
             shared_libs: [
+                "libqdMetaData",
                 "libhidlbase",
                 "libhidltransport",
                 "liblog",
@@ -20330,7 +20307,6 @@ cc_prebuilt_binary {
                 "vendor.qti.hardware.vpp@1.1",
                 "libcutils",
                 "libvpplibrary",
-                "libqdMetaData",
                 "libc++",
                 "libc",
                 "libm",
@@ -20355,6 +20331,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/wfdhdcphalservice",
             ],
             shared_libs: [
+                "libqdMetaData",
                 "android.hardware.drm@1.0",
                 "android.hardware.drm@1.1",
                 "android.hardware.drm@1.2",
@@ -20372,7 +20349,6 @@ cc_prebuilt_binary {
                 "libwfdhdcpservice_proprietary",
                 "libwfdcommonutils_proprietary",
                 "libwfdutils_proprietary",
-                "libqdMetaData",
                 "libavservices_minijail",
                 "libwfddisplayconfig_proprietary",
                 "libc",
